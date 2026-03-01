@@ -1,0 +1,12 @@
+torch>=1.9.0
+transformers>=4.11.0
+scikit-learn>=0.24.2
+numpy>=1.19.5
+nltk>=3.6.3 
+spacy
+networkx
+matplotlib
+pypdf
+Markdown
+pyyaml
+pyvis 
